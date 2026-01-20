@@ -1,0 +1,47 @@
+\documentclass[preprint, 1p, nonatbib]{elsarticle}
+
+\title{This is a specimen title\tnoteref{t1,t2}}
+\tnotetext[t1]{This document is the results of the research project funded by the National Science Foundation.}
+\tnotetext[t2]{The second title footnote which is a longer text matter to fill through the whole text width and overflow into another line in the footnotes area of the first page.}
+
+\author[1]{Yanzhao Wang\corref{cor1}\fnref{fn1}}
+\ead{ywang@ikp.uni-koeln.de}
+
+\author[2]{Igor Gasparic\fnref{fn2}}
+\ead{cvr@sayahna.org}
+\ead[url]{www.stmdocs.in}
+
+\author[1]{Andreas Zilges\fnref{fn2}}
+\ead{azilges@ikp.uni-koen.de}
+\ead[url]{www.stmdocs.in}
+
+\cortext[cor1]{Corresponding author}
+\fntext[fn1]{This is the first author footnote.}
+\fntext[fn2]{Another author footnote, this is a very long footnote and it should be a really long footnote. But this footnote is not yet sufficiently long enough to make two lines of footnote text.}
+\fntext[fn3]{Yet another author footnote.}
+
+\affiliation[1]{organization={University of Cologne}, addressline={Radarweg 29}, postcode={1043 NX}, city={Amsterdam}, country={The Netherlands}}
+\affiliation[2]{organization={University of Cologne}, addressline={Radarweg 29}, postcode={1043 NX}, city={Amsterdam}, country={The Netherlands}}
+
+\usepackage[
+natbib=true,
+  backend=biber,
+  style=numeric,      % similar to elsarticle-num
+  sorting=none
+]{biblatex}
+
+\addbibresource{reference.bib}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+    blah blah blah
+\end{abstract}
+
+asdfasdfasdfg\cite{BORETZKY2021165701}
+
+\printbibliography
+
+\end{document}
